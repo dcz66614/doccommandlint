@@ -1,0 +1,237 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "doccommandlint.registry/v1",
+  "title": "DocCommandLint registry",
+  "description": "Explicit CLI registry manifest for doccommandlint (doccommandlint.registry/v1). See PROJECT_BOOK.md §5.3.",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "type": "number",
+      "const": 1
+    },
+    "targetId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "completeness": {
+      "type": "string",
+      "enum": [
+        "complete",
+        "partial",
+        "unknown"
+      ]
+    },
+    "commands": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "targetId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "cli-command",
+              "slash-command"
+            ]
+          },
+          "path": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "aliases": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "options": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "long": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "short": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "takesValue": {
+                  "type": "boolean"
+                },
+                "scopePath": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              },
+              "required": [
+                "scopePath"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "sourceKind": {
+            "type": "string",
+            "enum": [
+              "source-ast",
+              "help-snapshot",
+              "manifest",
+              "opencode-config"
+            ]
+          },
+          "completeness": {
+            "type": "string",
+            "enum": [
+              "complete",
+              "partial",
+              "unknown"
+            ]
+          },
+          "sourcePath": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scope": {
+            "type": "string",
+            "enum": [
+              "custom",
+              "builtin"
+            ]
+          }
+        },
+        "required": [
+          "targetId",
+          "kind",
+          "path",
+          "aliases",
+          "options",
+          "sourceKind",
+          "completeness"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "source-ast",
+              "help-snapshot",
+              "manifest",
+              "opencode-config"
+            ]
+          },
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "detail": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "kind"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "slashScopeCoverage": {
+      "type": "object",
+      "properties": {
+        "custom": {
+          "type": "string",
+          "enum": [
+            "complete",
+            "partial",
+            "unknown"
+          ]
+        },
+        "builtin": {
+          "type": "string",
+          "enum": [
+            "complete",
+            "partial",
+            "unknown"
+          ]
+        },
+        "knownBuiltinNames": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "builtinCoverage": {
+          "type": "object",
+          "properties": {
+            "pinnedVersion": {
+              "type": "string",
+              "minLength": 1
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "retrieved": {
+              "type": "string",
+              "minLength": 1
+            },
+            "tagCommit": {
+              "type": "string",
+              "minLength": 1
+            },
+            "tarballSha256": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "pinnedVersion",
+            "source",
+            "retrieved",
+            "tagCommit",
+            "tarballSha256"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "custom",
+        "builtin"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "targetId",
+    "completeness",
+    "commands",
+    "sources"
+  ],
+  "additionalProperties": false
+}

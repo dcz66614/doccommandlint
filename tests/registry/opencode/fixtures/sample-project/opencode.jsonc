@@ -1,0 +1,15 @@
+{
+  // Synthetic OpenCode project config fixture (T007). Not a real project.
+  "$schema": "https://opencode.ai/config.json",
+  "commands": {
+    // Same name as .opencode/commands/review.md: JSONC wins (see adapter).
+    "review": {
+      "template": "Review $ARGUMENTS from the JSONC config.",
+      "description": "JSONC review command"
+    },
+    "deploy": {
+      "template": "Deploy $ARGUMENTS to staging.",
+      "description": "Deploy to staging"
+    },
+  },
+}

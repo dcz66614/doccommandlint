@@ -1,0 +1,18 @@
+=== npm run test:e2e ===
+
+> doccommandlint@0.1.0 test:e2e
+> playwright test
+
+
+Running 7 tests using 2 workers
+
+  ✓  1 tests/e2e/html-report.spec.ts:113:3 › offline HTML report › loads offline with zero external requests (1.9s)
+  ✓  2 tests/e2e/html-report.spec.ts:134:3 › offline HTML report › severity filter hides non-matching diagnostics (1.9s)
+  ✓  3 tests/e2e/html-report.spec.ts:143:3 › offline HTML report › rule and target filters combine (479ms)
+  ✓  4 tests/e2e/html-report.spec.ts:154:3 › offline HTML report › clicking a diagnostic shows its file, line and highlighted snippet (602ms)
+  ✓  5 tests/e2e/html-report.spec.ts:166:3 › offline HTML report › snippet uses the source line with the reference highlighted (585ms)
+  ✓  6 tests/e2e/html-report.spec.ts:175:3 › offline HTML report › registry evidence pane shows the selected diagnostic's registry (855ms)
+  ✓  7 tests/e2e/html-report.spec.ts:190:3 › offline HTML report › footer shows schema version, scan time, tool version and config hash (521ms)
+
+  7 passed (13.8s)
+EXIT_test_e2e=0

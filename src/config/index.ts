@@ -1,0 +1,76 @@
+/**
+ * P043 DocCommandLint — config module barrel (T002).
+ *
+ * Re-exports the frozen core types, the zod schemas and the loaders so
+ * later tasks import from `src/config/index.js` (or the specific module)
+ * instead of reaching across the tree.
+ */
+
+export {
+  CONFIG_CONTRACT_ID,
+  REGISTRY_CONTRACT_ID,
+  REPORT_CONTRACT_ID,
+  type AdapterKind,
+  type AnchorConfig,
+  type CommandReference,
+  type CommandReferenceKind,
+  type CommandReferenceOption,
+  type CommandRegistry,
+  type Diagnostic,
+  type DiagnosticConfidence,
+  type DiagnosticRuleId,
+  type DiagnosticSeverity,
+  type DocCommandLintConfig,
+  type HelpSnapshotRef,
+  type ProbeHelp,
+  type ProbeHelpConfig,
+  type RegistryCompleteness,
+  type RegistryEntry,
+  type RegistryEntryKind,
+  type RegistryOption,
+  type RegistrySource,
+  type RegistrySourceKind,
+  type ReportMetrics,
+  type ScanReport,
+  type Suppression,
+  type TargetConfig,
+} from "../core/types.js";
+export {
+  adapterKindSchema,
+  anchorConfigSchema,
+  commandReferenceOptionSchema,
+  commandReferenceSchema,
+  commandRegistrySchema,
+  configJsonSchema,
+  diagnosticConfidenceSchema,
+  diagnosticRuleIdSchema,
+  diagnosticSchema,
+  diagnosticSeveritySchema,
+  docCommandLintConfigSchema,
+  helpSnapshotRefSchema,
+  probeHelpConfigSchema,
+  probeHelpSchema,
+  registryCompletenessSchema,
+  registryEntryKindSchema,
+  registryEntrySchema,
+  registryJsonSchema,
+  registryOptionSchema,
+  registrySourceKindSchema,
+  registrySourceSchema,
+  reportJsonSchema,
+  reportMetricsSchema,
+  scanReportSchema,
+  suppressionSchema,
+  targetConfigSchema,
+} from "./schemas.js";
+export {
+  canonicalJson,
+  computeConfigHash,
+  loadConfigFile,
+  loadRegistryFile,
+  loadReportFile,
+  parseConfig,
+  parseRegistry,
+  parseReport,
+  type ParseResult,
+} from "./load.js";

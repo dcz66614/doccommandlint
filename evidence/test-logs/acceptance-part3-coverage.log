@@ -1,0 +1,113 @@
+=== npm run test:coverage ===
+
+> doccommandlint@0.1.0 test:coverage
+> vitest run --coverage
+
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90m/home/hatch/workspace/p043-establishment/doccommandlint[39m
+      [2mCoverage enabled with [22m[33mv8[39m
+
+ [32m✓[39m tests/docs/markdown/mdx.test.ts [2m([22m[2m14 tests[22m[2m)[22m[33m 483[2mms[22m[39m
+ [32m✓[39m tests/registry/gemini/gemini.test.ts [2m([22m[2m31 tests[22m[2m)[22m[33m 754[2mms[22m[39m
+[90mstdout[2m | tests/golden/golden.test.ts[2m > [22m[2mT011 golden corpus oracle[2m > [22m[2mscores the fixed 60-file corpus against the golden labels
+[22m[39moracle: TP=131 FP=0 FN=0 precision=1.0000 recall=1.0000 position=330/330 unsupported=19/19 distractors=61 leaks=0 anchors=16/16
+
+ [32m✓[39m tests/golden/golden.test.ts [2m([22m[2m1 test[22m[2m)[22m[33m 2624[2mms[22m[39m
+   [32m✓[39m T011 golden corpus oracle [2m(1)[22m
+     [33m[2m✓[22m[39m scores the fixed 60-file corpus against the golden labels[33m 2621[2mms[22m[39m
+ [32m✓[39m tests/docs/markdown/markdown.test.ts [2m([22m[2m17 tests[22m[2m)[22m[33m 464[2mms[22m[39m
+ [32m✓[39m tests/extract/extract.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 296[2mms[22m[39m
+ [32m✓[39m tests/anchors/anchors.test.ts [2m([22m[2m12 tests[22m[2m)[22m[33m 380[2mms[22m[39m
+ [32m✓[39m tests/config/registry.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 199[2mms[22m[39m
+ [32m✓[39m tests/config/config.test.ts [2m([22m[2m31 tests[22m[2m)[22m[32m 227[2mms[22m[39m
+ [32m✓[39m tests/integration/t012.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 290[2mms[22m[39m
+ [32m✓[39m tests/docs/markdown/unsupported.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 208[2mms[22m[39m
+ [32m✓[39m tests/registry/core/manifest.test.ts [2m([22m[2m14 tests[22m[2m)[22m[32m 105[2mms[22m[39m
+ [32m✓[39m tests/security/no-exec/no-exec.test.ts [2m([22m[2m5 tests[22m[2m)[22m[33m 375[2mms[22m[39m
+ [32m✓[39m tests/registry/opencode/opencode.test.ts [2m([22m[2m18 tests[22m[2m)[22m[32m 292[2mms[22m[39m
+ [32m✓[39m tests/report/json/json.test.ts [2m([22m[2m21 tests[22m[2m)[22m[32m 186[2mms[22m[39m
+ [32m✓[39m tests/config/schemas-sync.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 96[2mms[22m[39m
+ [32m✓[39m tests/registry/core/help-parser.test.ts [2m([22m[2m19 tests[22m[2m)[22m[32m 111[2mms[22m[39m
+ [32m✓[39m tests/report/html/html.test.ts [2m([22m[2m27 tests[22m[2m)[22m[32m 85[2mms[22m[39m
+ [32m✓[39m tests/registry/core/normalize.test.ts [2m([22m[2m16 tests[22m[2m)[22m[32m 91[2mms[22m[39m
+ [32m✓[39m tests/compare/commands.test.ts [2m([22m[2m32 tests[22m[2m)[22m[32m 166[2mms[22m[39m
+ [32m✓[39m tests/config/report.test.ts [2m([22m[2m18 tests[22m[2m)[22m[32m 97[2mms[22m[39m
+ [32m✓[39m tests/extract/tokenize.test.ts [2m([22m[2m27 tests[22m[2m)[22m[32m 66[2mms[22m[39m
+ [32m✓[39m tests/report/json/terminal.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+ [32m✓[39m tests/cli/cli.test.ts [2m([22m[2m25 tests[22m[2m)[22m[33m 46004[2mms[22m[39m
+   [32m✓[39m scan — exit code 0: clean scan [2m(3)[22m
+     [33m[2m✓[22m[39m exits 0, prints the table summary, and reports no errors[33m 4471[2mms[22m[39m
+     [33m[2m✓[22m[39m does not exit 1 for UNVERIFIABLE items (partial registry)[33m 4720[2mms[22m[39m
+     [33m[2m✓[22m[39m warnings do not cause exit 1 (missing anchor)[33m 4621[2mms[22m[39m
+   [32m✓[39m scan — exit code 1: deterministic errors [2m(2)[22m
+     [33m[2m✓[22m[39m exits 1 for an unknown slash command and an unknown subcommand[33m 2996[2mms[22m[39m
+     [33m[2m✓[22m[39m exits 1 for an unknown option in a known command scope[33m 1673[2mms[22m[39m
+   [32m✓[39m scan — exit code 2: invalid config / input / schema [2m(6)[22m
+     [33m[2m✓[22m[39m exits 2 when no config file exists[33m 1646[2mms[22m[39m
+     [33m[2m✓[22m[39m exits 2 when the config schema is invalid[33m 1929[2mms[22m[39m
+     [33m[2m✓[22m[39m exits 2 when no documents match[33m 1542[2mms[22m[39m
+     [33m[2m✓[22m[39m exits 2 for an unknown --format value[33m 1723[2mms[22m[39m
+     [33m[2m✓[22m[39m exits 2 for html without --out[33m 1772[2mms[22m[39m
+     [33m[2m✓[22m[39m exits 2 for an unknown option[33m 1613[2mms[22m[39m
+   [32m✓[39m scan — exit code 3: registry unavailable [2m(2)[22m
+     [33m[2m✓[22m[39m exits 3 when the registry manifest cannot be read[33m 1723[2mms[22m[39m
+     [33m[2m✓[22m[39m exits 3 when a help snapshot cannot be read[33m 1691[2mms[22m[39m
+   [32m✓[39m scan — JSON output [2m(3)[22m
+     [33m[2m✓[22m[39m writes --format json --out <path> and the file validates[33m 1824[2mms[22m[39m
+     [33m[2m✓[22m[39m prints JSON to stdout when --format json has no --out[33m 1808[2mms[22m[39m
+     [33m[2m✓[22m[39m scans explicit CLI paths instead of the config globs[33m 1577[2mms[22m[39m
+   [32m✓[39m scan — table,json,html --out <dir> [2m(1)[22m
+     [33m[2m✓[22m[39m writes doccommandlint.json and report.html into the directory[33m 1677[2mms[22m[39m
+   [32m✓[39m registry validate [2m(3)[22m
+     [33m[2m✓[22m[39m exits 0 for a valid manifest[33m 1632[2mms[22m[39m
+     [33m[2m✓[22m[39m exits 2 for a schema-invalid manifest[33m 1853[2mms[22m[39m
+     [33m[2m✓[22m[39m exits 3 for a missing manifest file[33m 1659[2mms[22m[39m
+   [32m✓[39m scan — help snapshot registry source [2m(1)[22m
+     [33m[2m✓[22m[39m loads a target registry from a --help snapshot[33m 1839[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m23 passed[39m[22m[90m (23)[39m
+[2m      Tests [22m [1m[32m383 passed[39m[22m[90m (383)[39m
+[2m   Start at [22m 14:31:10
+[2m   Duration [22m 49.49s[2m (tests 76%, import 19%, transform 3%, worker 2%)[22m
+
+[2m    Isolate [22m [33m23 workers spawned[39m[2m · ~583ms startup each (spawn + environment, per file)[22m
+[2m            [22m [2mat least ~3.88s faster with [22m[33misolate: false[39m[2m — reuses workers across files instead of one per file[22m
+
+[34m % [39m[2mCoverage report from [22m[33mv8[39m
+-------------------|---------|----------|---------|---------|-------------------
+File               | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-------------------|---------|----------|---------|---------|-------------------
+All files          |   87.69 |    77.64 |   93.79 |   89.44 |                   
+ src/cli           |   69.15 |    47.86 |   76.66 |   70.35 |                   
+  scan.ts          |   69.15 |    47.86 |   76.66 |   70.35 | ...79,682-690,695 
+ src/compare       |   93.08 |    83.92 |     100 |    96.5 |                   
+  commands.ts      |   93.08 |    83.92 |     100 |    96.5 | ...90,246,249,504 
+ src/config        |   95.06 |    82.35 |   95.45 |      95 |                   
+  index.ts         |       0 |        0 |       0 |       0 |                   
+  load.ts          |   90.47 |    76.92 |   93.75 |   90.24 | 109-113           
+  schemas.ts       |     100 |      100 |     100 |     100 |                   
+ src/core          |     100 |      100 |     100 |     100 |                   
+  types.ts         |     100 |      100 |     100 |     100 |                   
+ src/docs          |   91.98 |    80.79 |    97.5 |   94.52 |                   
+  anchors.ts       |   90.14 |    86.66 |     100 |   96.36 | 192,226           
+  extract.ts       |   94.14 |    85.71 |     100 |   97.07 | ...65,632,674-675 
+  markdown.ts      |   89.32 |    72.65 |      95 |   89.32 | ...00,657,661-666 
+ src/registry      |   94.04 |    87.86 |   90.69 |   96.38 |                   
+  help-parser.ts   |   94.47 |    87.09 |     100 |   98.02 | 322-326           
+  index.ts         |       0 |        0 |       0 |       0 |                   
+  manifest.ts      |     100 |      100 |     100 |     100 |                   
+  normalize.ts     |   92.74 |    87.85 |   85.18 |    93.8 | ...20,329-331,354 
+ ...istry/adapters |   85.17 |    72.82 |   94.87 |   87.78 |                   
+  gemini.ts        |   81.37 |    68.02 |    91.3 |   85.13 | ...02,916,950-954 
+  opencode.ts      |   94.18 |     87.5 |     100 |   93.82 | ...83-286,364-365 
+ src/report        |   98.69 |    84.25 |   97.82 |   99.29 |                   
+  html.ts          |   98.87 |    82.97 |     100 |     100 | ...53-470,472-476 
+  json.ts          |   97.36 |     82.6 |      90 |   97.05 | 77                
+  terminal.ts      |     100 |      100 |     100 |     100 |                   
+  types.ts         |     100 |      100 |     100 |     100 |                   
+ src/shell         |   89.75 |    84.74 |     100 |   89.74 |                   
+  tokenize.ts      |   89.75 |    84.74 |     100 |   89.74 | ...27,542-544,596 
+ tests/oracle      |   77.84 |    65.93 |      92 |   78.31 |                   
+  oracle.ts        |   77.84 |    65.93 |      92 |   78.31 | ...37,440,443,446 
+-------------------|---------|----------|---------|---------|-------------------
+EXIT_test_coverage=0

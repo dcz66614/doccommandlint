@@ -1,0 +1,18 @@
+=== npm run build ===
+
+> doccommandlint@0.1.0 build
+> tsc -p tsconfig.build.json
+
+EXIT_build=0
+=== npm run verify:release ===
+
+> doccommandlint@0.1.0 verify:release
+> node scripts/verify-release.mjs
+
+ok: package manifest (package.json)
+ok: dependency lockfile (package-lock.json)
+ok: built CLI entry point (dist/cli/index.js)
+ok: package manifest parses as JSON (package.json)
+ok: dependency lockfile parses as JSON (package-lock.json)
+verify:release PASS (T001 stub checks)
+EXIT_verify_release=0

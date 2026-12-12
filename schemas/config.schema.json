@@ -1,0 +1,208 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "doccommandlint.config/v1",
+  "title": "DocCommandLint configuration",
+  "description": "Configuration file for doccommandlint (doccommandlint.config/v1). See PROJECT_BOOK.md §6.1.",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "type": "number",
+      "const": 1
+    },
+    "documents": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "targets": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "executable": {
+            "type": "string",
+            "minLength": 1
+          },
+          "aliases": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "adapter": {
+            "type": "string",
+            "enum": [
+              "gemini",
+              "opencode",
+              "generic"
+            ]
+          },
+          "sourceRoot": {
+            "type": "string",
+            "minLength": 1
+          },
+          "version": {
+            "type": "string",
+            "minLength": 1
+          },
+          "helpSnapshot": {
+            "type": "string",
+            "minLength": 1
+          },
+          "helpSnapshots": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "commandPath": {
+                  "minItems": 1,
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "path": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "commandPath",
+                "path"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "registryManifest": {
+            "type": "string",
+            "minLength": 1
+          },
+          "probeHelp": {
+            "anyOf": [
+              {
+                "type": "boolean",
+                "const": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "enabled": {
+                    "type": "boolean",
+                    "const": true
+                  },
+                  "executablePath": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "fixedArgs": {
+                    "type": "array",
+                    "items": [
+                      {
+                        "type": "string",
+                        "const": "--help"
+                      }
+                    ],
+                    "additionalItems": false,
+                    "minItems": 1,
+                    "maxItems": 1
+                  }
+                },
+                "required": [
+                  "enabled",
+                  "executablePath",
+                  "fixedArgs"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "executable",
+          "adapter"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "anchors": {
+      "type": "object",
+      "properties": {
+        "enabled": {
+          "type": "boolean"
+        },
+        "scope": {
+          "type": "string",
+          "enum": [
+            "repository",
+            "file"
+          ]
+        }
+      },
+      "required": [
+        "enabled"
+      ],
+      "additionalProperties": false
+    },
+    "suppressions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "ruleId": {
+            "type": "string",
+            "enum": [
+              "DCL-CMD-UNKNOWN",
+              "DCL-OPTION-UNKNOWN",
+              "DCL-SLASH-UNKNOWN",
+              "DCL-ANCHOR-MISSING",
+              "DCL-REGISTRY-INCOMPLETE",
+              "DCL-PARSE-UNSUPPORTED",
+              "DCL-IGNORED"
+            ]
+          },
+          "file": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reference": {
+            "type": "string",
+            "minLength": 1
+          },
+          "targetId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "reason"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "documents",
+    "targets",
+    "anchors",
+    "suppressions"
+  ],
+  "additionalProperties": false
+}

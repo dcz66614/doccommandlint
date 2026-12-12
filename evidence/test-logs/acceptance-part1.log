@@ -1,0 +1,13 @@
+=== npm ci ===
+
+added 249 packages in 12s
+
+130 packages are looking for funding
+  run `npm fund` for details
+EXIT_npm_ci=0
+=== npm run typecheck ===
+
+> doccommandlint@0.1.0 typecheck
+> tsc --noEmit
+
+EXIT_typecheck=0

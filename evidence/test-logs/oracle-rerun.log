@@ -1,0 +1,54 @@
+{
+  "filesScanned": 60,
+  "referencesExtracted": 330,
+  "scanExitCode": 1,
+  "labels": {
+    "references": 330,
+    "valid": 199,
+    "invalid": 131,
+    "unverifiable": 19,
+    "distractors": 61,
+    "anchors": 16
+  },
+  "tp": 131,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1,
+  "recall": 1,
+  "position": {
+    "checked": 330,
+    "passed": 330,
+    "rate": 1
+  },
+  "unverifiableCheck": {
+    "checked": 19,
+    "passed": 19
+  },
+  "distractorCheck": {
+    "checked": 61,
+    "leaks": 0
+  },
+  "anchorCheck": {
+    "checked": 16,
+    "passed": 16
+  },
+  "completeness": {
+    "unlabeledReferences": [],
+    "unlabeledUnverifiable": [],
+    "unexpectedErrorDiagnostics": [],
+    "unexpectedParseUnsupported": [],
+    "registryIncompleteDiagnostics": [],
+    "unexpectedAnchorMissing": []
+  },
+  "failures": [],
+  "thresholds": {
+    "precision": true,
+    "recall": true,
+    "position": true,
+    "unsupported": true,
+    "anchors": true,
+    "distractors": true,
+    "completeness": true
+  },
+  "passed": true
+}

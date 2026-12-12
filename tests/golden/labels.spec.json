@@ -1,0 +1,2197 @@
+{
+ "version": 1,
+ "note": "Hand-written golden labels for the P043 T011 corpus. Each entry names a fixture file, the exact source text (raw) and the expected outcome decided by hand from the frozen registry manifests (tests/fixtures/registries/*.registry.json). 'occurrence' is the 1-based occurrence of 'raw' inside the file (default 1). Line/column are resolved from the fixture text by tests/oracle/build-labels.mjs, which never imports src/ — the labels are the independent truth; the oracle only compares the real scan pipeline against them.",
+ "references": [
+  {
+   "expected": "valid",
+   "file": "docs/01-gemini-cli-valid.md",
+   "raw": "gemini --help"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/01-gemini-cli-valid.md",
+   "raw": "gemini --version"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/01-gemini-cli-valid.md",
+   "raw": "gemini -hv"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/01-gemini-cli-valid.md",
+   "raw": "gemini --model gemini-2.5-pro"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/01-gemini-cli-valid.md",
+   "raw": "gemini --model=gemini-2.5-flash"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/01-gemini-cli-valid.md",
+   "raw": "gemini --sandbox"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/01-gemini-cli-valid.md",
+   "raw": "gemini --debug"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/01-gemini-cli-valid.md",
+   "raw": "gemini config list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/01-gemini-cli-valid.md",
+   "raw": "gemini config list --json"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/01-gemini-cli-valid.md",
+   "raw": "gemini config get \"theme\""
+  },
+  {
+   "expected": "valid",
+   "file": "docs/02-gemini-cli-valid-alias.md",
+   "raw": "gemini cfg list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/02-gemini-cli-valid-alias.md",
+   "raw": "gemini cfg list --json"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/02-gemini-cli-valid-alias.md",
+   "raw": "gemini config set \"theme\" \"dark\""
+  },
+  {
+   "expected": "valid",
+   "file": "docs/02-gemini-cli-valid-alias.md",
+   "raw": "gemini extensions list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/02-gemini-cli-valid-alias.md",
+   "raw": "gemini ext list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/02-gemini-cli-valid-alias.md",
+   "raw": "gemini extensions list --json"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/02-gemini-cli-valid-alias.md",
+   "raw": "gemini extensions install \"foo\" --force"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/02-gemini-cli-valid-alias.md",
+   "raw": "gemini extensions uninstall \"foo\""
+  },
+  {
+   "expected": "valid",
+   "file": "docs/02-gemini-cli-valid-alias.md",
+   "raw": "gemini mcp list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/02-gemini-cli-valid-alias.md",
+   "raw": "gemini mcp add \"server\" --scope project"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/03-gemini-cli-valid-forms.md",
+   "occurrence": 1,
+   "raw": "gemini config list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/03-gemini-cli-valid-forms.md",
+   "occurrence": 2,
+   "raw": "gemini config list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/03-gemini-cli-valid-forms.md",
+   "occurrence": 3,
+   "raw": "gemini config list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/03-gemini-cli-valid-forms.md",
+   "occurrence": 4,
+   "raw": "gemini config list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/03-gemini-cli-valid-forms.md",
+   "raw": "gemini --help"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/03-gemini-cli-valid-forms.md",
+   "raw": "gemini memory show"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/03-gemini-cli-valid-forms.md",
+   "raw": "gemini mem show"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/03-gemini-cli-valid-forms.md",
+   "raw": "gemini memory add \"remember this\""
+  },
+  {
+   "expected": "valid",
+   "file": "docs/03-gemini-cli-valid-forms.md",
+   "raw": "gemini memory refresh"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/03-gemini-cli-valid-forms.md",
+   "raw": "gemini stats"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/03-gemini-cli-valid-forms.md",
+   "raw": "gemini stats --json"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/03-gemini-cli-valid-forms.md",
+   "raw": "gemini ide"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/03-gemini-cli-valid-forms.md",
+   "raw": "gemini auth login"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/03-gemini-cli-valid-forms.md",
+   "raw": "gemini auth logout"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/04-gemini-cli-valid-inline.md",
+   "raw": "gemini config list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/04-gemini-cli-valid-inline.md",
+   "raw": "gemini --help"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/04-gemini-cli-valid-inline.md",
+   "raw": "gemini extensions install \"foo\""
+  },
+  {
+   "expected": "valid",
+   "file": "docs/04-gemini-cli-valid-inline.md",
+   "raw": "gemini stats --json"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/04-gemini-cli-valid-inline.md",
+   "raw": "gemini mcp list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/05-opencode-cli-valid.md",
+   "raw": "opencode run"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/05-opencode-cli-valid.md",
+   "raw": "opencode run --model opus --agent build"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/05-opencode-cli-valid.md",
+   "raw": "opencode run --format json"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/05-opencode-cli-valid.md",
+   "raw": "opencode serve --port 8080"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/05-opencode-cli-valid.md",
+   "raw": "opencode serve --host 127.0.0.1 --port 3000"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/05-opencode-cli-valid.md",
+   "raw": "opencode auth login"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/05-opencode-cli-valid.md",
+   "raw": "opencode auth logout"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/05-opencode-cli-valid.md",
+   "raw": "opencode models"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/05-opencode-cli-valid.md",
+   "raw": "opencode upgrade"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/05-opencode-cli-valid.md",
+   "raw": "opencode --version"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/05-opencode-cli-valid.md",
+   "raw": "opencode --continue"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/05-opencode-cli-valid.md",
+   "raw": "opencode -c"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/06-opencode-cli-valid-forms.md",
+   "occurrence": 1,
+   "raw": "opencode run"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/06-opencode-cli-valid-forms.md",
+   "occurrence": 2,
+   "raw": "opencode run"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/06-opencode-cli-valid-forms.md",
+   "occurrence": 3,
+   "raw": "opencode run"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/06-opencode-cli-valid-forms.md",
+   "raw": "opencode serve --port 9000"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/06-opencode-cli-valid-forms.md",
+   "raw": "opencode run --model opus"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/06-opencode-cli-valid-forms.md",
+   "raw": "opencode --help"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/07-gemini-slash-valid.md",
+   "raw": "/help"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/07-gemini-slash-valid.md",
+   "raw": "/clear"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/07-gemini-slash-valid.md",
+   "raw": "/compress"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/07-gemini-slash-valid.md",
+   "raw": "/summarize"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/07-gemini-slash-valid.md",
+   "raw": "/memory show"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/07-gemini-slash-valid.md",
+   "raw": "/mem show"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/07-gemini-slash-valid.md",
+   "raw": "/memory add"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/07-gemini-slash-valid.md",
+   "raw": "/stats"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/07-gemini-slash-valid.md",
+   "raw": "/tools"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/07-gemini-slash-valid.md",
+   "raw": "/about"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/07-gemini-slash-valid.md",
+   "raw": "/quit"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/07-gemini-slash-valid.md",
+   "raw": "/chat resume"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/07-gemini-slash-valid.md",
+   "raw": "/chat list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/08-opencode-slash-valid.md",
+   "raw": "/init"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/08-opencode-slash-valid.md",
+   "raw": "/review"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/08-opencode-slash-valid.md",
+   "raw": "/plan"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/08-opencode-slash-valid.md",
+   "raw": "/session new"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/08-opencode-slash-valid.md",
+   "raw": "/team plan"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/08-opencode-slash-valid.md",
+   "raw": "/compact"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/08-opencode-slash-valid.md",
+   "raw": "/doctor"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/09-slash-valid-mdx.mdx",
+   "raw": "/copy"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/09-slash-valid-mdx.mdx",
+   "raw": "/docs"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/09-slash-valid-mdx.mdx",
+   "raw": "/editor"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/09-slash-valid-mdx.mdx",
+   "raw": "/theme"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/09-slash-valid-mdx.mdx",
+   "raw": "/vim"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/09-slash-valid-mdx.mdx",
+   "raw": "/extensions"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/09-slash-valid-mdx.mdx",
+   "raw": "/setup-github"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/09-slash-valid-mdx.mdx",
+   "raw": "/settings"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/10-gemini-cli-invalid.mdx",
+   "raw": "/shells"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/10-gemini-cli-invalid.mdx",
+   "raw": "gemini config delete"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/10-gemini-cli-invalid.mdx",
+   "raw": "gemini frobnicate"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/11-gemini-cli-invalid-cmd.md",
+   "raw": "gemini config remove"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/11-gemini-cli-invalid-cmd.md",
+   "raw": "gemini extensions enable \"foo\""
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/11-gemini-cli-invalid-cmd.md",
+   "raw": "gemini extensions disable \"foo\""
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/11-gemini-cli-invalid-cmd.md",
+   "raw": "gemini mcp remove \"server\""
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/11-gemini-cli-invalid-cmd.md",
+   "raw": "gemini memory clear"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/11-gemini-cli-invalid-cmd.md",
+   "raw": "gemini stats export"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/11-gemini-cli-invalid-cmd.md",
+   "raw": "gemini chat list"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/11-gemini-cli-invalid-cmd.md",
+   "raw": "gemini auth register"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/12-gemini-cli-invalid-alias.md",
+   "raw": "gemini cfgs list"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/12-gemini-cli-invalid-alias.md",
+   "raw": "gemini extension list"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/12-gemini-cli-invalid-alias.md",
+   "raw": "gemini memor show"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/12-gemini-cli-invalid-alias.md",
+   "raw": "gemini configg list"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/12-gemini-cli-invalid-alias.md",
+   "raw": "gemini exts list"
+  },
+  {
+   "expected": "unknown-option",
+   "file": "docs/13-gemini-cli-invalid-option.md",
+   "raw": "gemini config list --bogus"
+  },
+  {
+   "expected": "unknown-option",
+   "file": "docs/13-gemini-cli-invalid-option.md",
+   "raw": "gemini --bogus"
+  },
+  {
+   "expected": "unknown-option",
+   "file": "docs/13-gemini-cli-invalid-option.md",
+   "raw": "gemini config list -z"
+  },
+  {
+   "expected": "unknown-option",
+   "file": "docs/13-gemini-cli-invalid-option.md",
+   "raw": "gemini extensions install \"foo\" --bogus"
+  },
+  {
+   "expected": "unknown-option",
+   "file": "docs/13-gemini-cli-invalid-option.md",
+   "raw": "gemini mcp add \"server\" --bogus"
+  },
+  {
+   "expected": "unknown-option",
+   "file": "docs/13-gemini-cli-invalid-option.md",
+   "raw": "gemini stats --bogus"
+  },
+  {
+   "expected": "unknown-option",
+   "file": "docs/13-gemini-cli-invalid-option.md",
+   "raw": "gemini config list --json --bogus"
+  },
+  {
+   "expected": "unknown-option",
+   "file": "docs/13-gemini-cli-invalid-option.md",
+   "raw": "gemini extensions install \"foo\" --force --bogus"
+  },
+  {
+   "expected": "unknown-option",
+   "file": "docs/14-gemini-cli-invalid-option-scope.md",
+   "raw": "gemini config get --json"
+  },
+  {
+   "expected": "unknown-option",
+   "file": "docs/14-gemini-cli-invalid-option-scope.md",
+   "raw": "gemini extensions list --force"
+  },
+  {
+   "expected": "unknown-option",
+   "file": "docs/14-gemini-cli-invalid-option-scope.md",
+   "raw": "gemini mcp list --scope project"
+  },
+  {
+   "expected": "unknown-option",
+   "file": "docs/14-gemini-cli-invalid-option-scope.md",
+   "raw": "gemini memory show --json"
+  },
+  {
+   "expected": "unknown-option",
+   "file": "docs/14-gemini-cli-invalid-option-scope.md",
+   "raw": "gemini auth login --json"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/14-gemini-cli-invalid-option-scope.md",
+   "raw": "gemini frobnicate --bogus"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/15-opencode-cli-invalid.md",
+   "raw": "opencode deploy"
+  },
+  {
+   "expected": "unknown-option",
+   "file": "docs/15-opencode-cli-invalid.md",
+   "raw": "opencode run --bogus"
+  },
+  {
+   "expected": "unknown-option",
+   "file": "docs/15-opencode-cli-invalid.md",
+   "raw": "opencode serve --bogus"
+  },
+  {
+   "expected": "unknown-option",
+   "file": "docs/15-opencode-cli-invalid.md",
+   "raw": "opencode serve --port 8080 --bogus"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/15-opencode-cli-invalid.md",
+   "raw": "opencode auth register"
+  },
+  {
+   "expected": "unknown-option",
+   "file": "docs/15-opencode-cli-invalid.md",
+   "raw": "opencode models --json"
+  },
+  {
+   "expected": "unknown-option",
+   "file": "docs/15-opencode-cli-invalid.md",
+   "raw": "opencode --bogus"
+  },
+  {
+   "expected": "unknown-option",
+   "file": "docs/15-opencode-cli-invalid.md",
+   "raw": "opencode upgrade --force"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/15-opencode-cli-invalid.md",
+   "raw": "opencode session list"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/16-slash-invalid-removed.md",
+   "occurrence": 1,
+   "raw": "/shells"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/16-slash-invalid-removed.md",
+   "raw": "/bashes"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/16-slash-invalid-removed.md",
+   "occurrence": 2,
+   "raw": "/shells"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/17-slash-invalid.md",
+   "raw": "/deploy"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/17-slash-invalid.md",
+   "raw": "/publish"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/17-slash-invalid.md",
+   "raw": "/shell"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/17-slash-invalid.md",
+   "raw": "/terminal"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/17-slash-invalid.md",
+   "raw": "/sandbox"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/17-slash-invalid.md",
+   "raw": "/worktree"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/17-slash-invalid.md",
+   "raw": "/pr"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/17-slash-invalid.md",
+   "raw": "/issue"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/17-slash-invalid.md",
+   "raw": "/commit"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/17-slash-invalid.md",
+   "raw": "/push"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/17-slash-invalid.md",
+   "raw": "/status"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/17-slash-invalid.md",
+   "raw": "/diff"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/18-slash-invalid-2.md",
+   "raw": "/test"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/18-slash-invalid-2.md",
+   "raw": "/lint"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/18-slash-invalid-2.md",
+   "raw": "/build"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/18-slash-invalid-2.md",
+   "raw": "/debug"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/18-slash-invalid-2.md",
+   "raw": "/config"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/18-slash-invalid-2.md",
+   "raw": "/setup"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/18-slash-invalid-2.md",
+   "raw": "/install"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/18-slash-invalid-2.md",
+   "raw": "/update"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/18-slash-invalid-2.md",
+   "raw": "/upgrade"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/18-slash-invalid-2.md",
+   "raw": "/remove"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/18-slash-invalid-2.md",
+   "raw": "/delete"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/18-slash-invalid-2.md",
+   "raw": "/reset"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/19-slash-invalid-alias-option.md",
+   "raw": "/mems show"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/19-slash-invalid-alias-option.md",
+   "raw": "/memory delete"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/19-slash-invalid-alias-option.md",
+   "raw": "/chat delete"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/19-slash-invalid-alias-option.md",
+   "raw": "/session delete"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/19-slash-invalid-alias-option.md",
+   "raw": "/team delete"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/19-slash-invalid-alias-option.md",
+   "raw": "/memory show --bogus"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/20-invalid-inline.mdx",
+   "occurrence": 1,
+   "raw": "/shells"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/20-invalid-inline.mdx",
+   "raw": "gemini config delete"
+  },
+  {
+   "expected": "unknown-option",
+   "file": "docs/20-invalid-inline.mdx",
+   "raw": "gemini --bogus"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/20-invalid-inline.mdx",
+   "raw": "/bashes"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/20-invalid-inline.mdx",
+   "occurrence": 2,
+   "raw": "/shells"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/25-distractor-comments-history.md",
+   "raw": "gemini config list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/27-distractor-shell-noise.md",
+   "raw": "gemini --help"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/32-unverifiable-misc.md",
+   "occurrence": 1,
+   "raw": "gemini config list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/33-mixed-tutorial-1.md",
+   "raw": "gemini --help"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/33-mixed-tutorial-1.md",
+   "raw": "gemini config list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/33-mixed-tutorial-1.md",
+   "raw": "gemini config set \"theme\" \"dark\""
+  },
+  {
+   "expected": "valid",
+   "file": "docs/33-mixed-tutorial-1.md",
+   "raw": "gemini extensions install \"foo\" --force"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/33-mixed-tutorial-1.md",
+   "raw": "gemini extensions list"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/33-mixed-tutorial-1.md",
+   "raw": "/shells"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/34-mixed-tutorial-2.md",
+   "raw": "gemini memory show"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/34-mixed-tutorial-2.md",
+   "raw": "gemini memory add \"onboard the new hire\""
+  },
+  {
+   "expected": "valid",
+   "file": "docs/34-mixed-tutorial-2.md",
+   "raw": "gemini stats --json"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/34-mixed-tutorial-2.md",
+   "raw": "gemini memory clear"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/34-mixed-tutorial-2.md",
+   "raw": "/memory delete"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/35-mixed-migration.md",
+   "occurrence": 1,
+   "raw": "gemini config list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/35-mixed-migration.md",
+   "occurrence": 2,
+   "raw": "gemini config list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/35-mixed-migration.md",
+   "raw": "gemini cfg list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/35-mixed-migration.md",
+   "raw": "/chat list"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/35-mixed-migration.md",
+   "raw": "gemini config delete"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/35-mixed-migration.md",
+   "raw": "/shells"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/36-mixed-reference.md",
+   "raw": "gemini mcp list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/36-mixed-reference.md",
+   "raw": "gemini mcp add \"server\""
+  },
+  {
+   "expected": "valid",
+   "file": "docs/36-mixed-reference.md",
+   "raw": "opencode run"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/36-mixed-reference.md",
+   "raw": "/help"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/36-mixed-reference.md",
+   "raw": "gemini mcp remove \"server\""
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/36-mixed-reference.md",
+   "raw": "opencode deploy"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/36-mixed-reference.md",
+   "raw": "/deploy"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/37-mixed-quickstart.md",
+   "raw": "opencode run"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/37-mixed-quickstart.md",
+   "raw": "opencode auth login"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/37-mixed-quickstart.md",
+   "raw": "/init"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/37-mixed-quickstart.md",
+   "raw": "/review"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/37-mixed-quickstart.md",
+   "raw": "opencode serve --port 3000"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/37-mixed-quickstart.md",
+   "raw": "/deploy"
+  },
+  {
+   "expected": "unknown-option",
+   "file": "docs/37-mixed-quickstart.md",
+   "raw": "opencode serve --bogus"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/38-mixed-troubleshooting.md",
+   "raw": "gemini config list --json"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/38-mixed-troubleshooting.md",
+   "raw": "/doctor"
+  },
+  {
+   "expected": "unknown-option",
+   "file": "docs/38-mixed-troubleshooting.md",
+   "raw": "gemini --bogus"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/38-mixed-troubleshooting.md",
+   "raw": "/debug"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/39-mixed-changelog.md",
+   "occurrence": 1,
+   "raw": "gemini memory refresh"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/39-mixed-changelog.md",
+   "raw": "/setup-github"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/39-mixed-changelog.md",
+   "occurrence": 2,
+   "raw": "gemini memory refresh"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/39-mixed-changelog.md",
+   "raw": "gemini stats"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/39-mixed-changelog.md",
+   "raw": "gemini config delete"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/39-mixed-changelog.md",
+   "raw": "/shells"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/40-mixed-faq.md",
+   "raw": "gemini extensions list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/40-mixed-faq.md",
+   "raw": "gemini --version"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/40-mixed-faq.md",
+   "raw": "opencode --version"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/40-mixed-faq.md",
+   "raw": "/shells"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/41-console-fence.md",
+   "raw": "gemini --help"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/41-console-fence.md",
+   "raw": "gemini config list --json"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/41-console-fence.md",
+   "raw": "gemini extensions list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/41-console-fence.md",
+   "raw": "opencode run"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/41-console-fence.md",
+   "raw": "/help"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/41-console-fence.md",
+   "raw": "/shells"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/42-powershell-fence.md",
+   "raw": "gemini config list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/42-powershell-fence.md",
+   "raw": "gemini --version"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/42-powershell-fence.md",
+   "raw": "opencode models"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/42-powershell-fence.md",
+   "raw": "gemini stats --json"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/42-powershell-fence.md",
+   "raw": "gemini config delete"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/42-powershell-fence.md",
+   "raw": "opencode deploy"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/43-zsh-sh-fences.md",
+   "raw": "gemini ide"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/43-zsh-sh-fences.md",
+   "raw": "gemini auth login"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/43-zsh-sh-fences.md",
+   "raw": "opencode upgrade"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/43-zsh-sh-fences.md",
+   "raw": "gemini memory show"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/43-zsh-sh-fences.md",
+   "raw": "gemini auth register"
+  },
+  {
+   "expected": "unknown-option",
+   "file": "docs/43-zsh-sh-fences.md",
+   "raw": "opencode --bogus"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/43-zsh-sh-fences.md",
+   "raw": "gemini memory clear"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/44-separator-and-shorts.md",
+   "raw": "gemini -- --json"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/44-separator-and-shorts.md",
+   "raw": "gemini config list -- --json"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/44-separator-and-shorts.md",
+   "raw": "gemini -hv"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/44-separator-and-shorts.md",
+   "raw": "opencode -c"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/44-separator-and-shorts.md",
+   "raw": "gemini --model=gemini-2.5-pro"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/44-separator-and-shorts.md",
+   "raw": "opencode run --format=json"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/44-separator-and-shorts.md",
+   "raw": "gemini extensions install \"foo\" --force=true"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/45-mdx-mixed-valid.mdx",
+   "raw": "gemini --help"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/45-mdx-mixed-valid.mdx",
+   "raw": "gemini config list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/45-mdx-mixed-valid.mdx",
+   "raw": "gemini extensions list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/45-mdx-mixed-valid.mdx",
+   "raw": "/tools"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/45-mdx-mixed-valid.mdx",
+   "raw": "/session list"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/46-mdx-mixed-invalid.mdx",
+   "raw": "gemini extensions enable \"foo\""
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/46-mdx-mixed-invalid.mdx",
+   "raw": "opencode deploy"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/46-mdx-mixed-invalid.mdx",
+   "raw": "/team delete"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/48-heredoc-and-pipes.md",
+   "occurrence": 1,
+   "raw": "gemini config list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/48-heredoc-and-pipes.md",
+   "raw": "gemini stats --json"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/48-heredoc-and-pipes.md",
+   "raw": "opencode run"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/48-heredoc-and-pipes.md",
+   "raw": "opencode models"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/48-heredoc-and-pipes.md",
+   "occurrence": 2,
+   "raw": "gemini config list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/48-heredoc-and-pipes.md",
+   "occurrence": 2,
+   "raw": "gemini stats"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/48-heredoc-and-pipes.md",
+   "raw": "gemini extensions list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/48-heredoc-and-pipes.md",
+   "occurrence": 3,
+   "raw": "gemini config list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/49-more-valid-cli.md",
+   "raw": "gemini mcp list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/49-more-valid-cli.md",
+   "raw": "gemini auth login"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/49-more-valid-cli.md",
+   "raw": "gemini auth logout"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/49-more-valid-cli.md",
+   "raw": "gemini ide"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/49-more-valid-cli.md",
+   "raw": "gemini stats"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/49-more-valid-cli.md",
+   "raw": "opencode auth login"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/49-more-valid-cli.md",
+   "raw": "opencode models"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/49-more-valid-cli.md",
+   "raw": "opencode serve --host localhost"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/49-more-valid-cli.md",
+   "raw": "/copy"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/49-more-valid-cli.md",
+   "raw": "/docs"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/49-more-valid-cli.md",
+   "raw": "/vim"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/49-more-valid-cli.md",
+   "raw": "/about"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/50-more-invalid-cli.md",
+   "raw": "gemini config delete"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/50-more-invalid-cli.md",
+   "raw": "gemini mcp remove \"server\""
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/50-more-invalid-cli.md",
+   "raw": "opencode auth register"
+  },
+  {
+   "expected": "unknown-option",
+   "file": "docs/50-more-invalid-cli.md",
+   "raw": "opencode run --bogus"
+  },
+  {
+   "expected": "unknown-option",
+   "file": "docs/50-more-invalid-cli.md",
+   "raw": "gemini extensions list --bogus"
+  },
+  {
+   "expected": "unknown-option",
+   "file": "docs/50-more-invalid-cli.md",
+   "raw": "gemini --bogus"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/50-more-invalid-cli.md",
+   "raw": "/delete"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/50-more-invalid-cli.md",
+   "raw": "/publish"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/50-more-invalid-cli.md",
+   "raw": "/worktree"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/51-more-valid-slash.md",
+   "raw": "/bug"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/51-more-valid-slash.md",
+   "raw": "/editor"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/51-more-valid-slash.md",
+   "raw": "/theme"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/51-more-valid-slash.md",
+   "raw": "/auth"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/51-more-valid-slash.md",
+   "raw": "/mcp"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/51-more-valid-slash.md",
+   "raw": "/chat"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/51-more-valid-slash.md",
+   "raw": "/chat resume"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/51-more-valid-slash.md",
+   "raw": "/new"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/51-more-valid-slash.md",
+   "raw": "/share"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/51-more-valid-slash.md",
+   "raw": "/export"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/51-more-valid-slash.md",
+   "raw": "/agents"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/51-more-valid-slash.md",
+   "raw": "/model"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/51-more-valid-slash.md",
+   "raw": "/undo"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/51-more-valid-slash.md",
+   "raw": "/redo"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/51-more-valid-slash.md",
+   "raw": "/exit"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/51-more-valid-slash.md",
+   "raw": "/session fork"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/52-more-invalid-slash.md",
+   "raw": "/trace"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/52-more-invalid-slash.md",
+   "raw": "/profile"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/52-more-invalid-slash.md",
+   "raw": "/cache"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/52-more-invalid-slash.md",
+   "raw": "/import"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/52-more-invalid-slash.md",
+   "raw": "/backup"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/52-more-invalid-slash.md",
+   "raw": "/restore"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/52-more-invalid-slash.md",
+   "raw": "/commit"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/52-more-invalid-slash.md",
+   "raw": "/status"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/52-more-invalid-slash.md",
+   "raw": "/diff"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/55-mixed-final-1.md",
+   "raw": "gemini --help"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/55-mixed-final-1.md",
+   "raw": "opencode auth login"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/55-mixed-final-1.md",
+   "raw": "gemini config list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/55-mixed-final-1.md",
+   "raw": "gemini extensions list"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/55-mixed-final-1.md",
+   "raw": "gemini config delete"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/55-mixed-final-1.md",
+   "raw": "/shells"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/56-mixed-final-2.md",
+   "raw": "gemini memory show"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/56-mixed-final-2.md",
+   "raw": "gemini mcp list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/56-mixed-final-2.md",
+   "raw": "opencode serve --port 8080"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/56-mixed-final-2.md",
+   "raw": "/chat list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/56-mixed-final-2.md",
+   "raw": "opencode run"
+  },
+  {
+   "expected": "unknown-slash",
+   "file": "docs/56-mixed-final-2.md",
+   "raw": "/bashes"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/56-mixed-final-2.md",
+   "raw": "opencode deploy"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/57-edge-quoting.md",
+   "raw": "gemini config get \"theme\""
+  },
+  {
+   "expected": "valid",
+   "file": "docs/57-edge-quoting.md",
+   "raw": "gemini config set \"theme\" \"dark\""
+  },
+  {
+   "expected": "valid",
+   "file": "docs/57-edge-quoting.md",
+   "raw": "gemini memory add 'remember this'"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/57-edge-quoting.md",
+   "raw": "gemini extensions install \"my ext\" --force"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/57-edge-quoting.md",
+   "raw": "opencode run --model \"opus\""
+  },
+  {
+   "expected": "valid",
+   "file": "docs/58-edge-prompts.md",
+   "raw": "gemini config list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/58-edge-prompts.md",
+   "raw": "gemini --help"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/58-edge-prompts.md",
+   "raw": "gemini stats --json"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/58-edge-prompts.md",
+   "raw": "gemini mcp list"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/58-edge-prompts.md",
+   "raw": "opencode run"
+  },
+  {
+   "expected": "unknown-command",
+   "file": "docs/58-edge-prompts.md",
+   "raw": "gemini config delete"
+  },
+  {
+   "file": "docs/16-slash-invalid-removed.md",
+   "raw": "/bashes",
+   "occurrence": 2,
+   "expected": "unknown-slash"
+  },
+  {
+   "file": "docs/16-slash-invalid-removed.md",
+   "raw": "/shells",
+   "occurrence": 3,
+   "expected": "unknown-slash"
+  },
+  {
+   "file": "docs/19-slash-invalid-alias-option.md",
+   "raw": "/mems",
+   "expected": "unknown-slash"
+  },
+  {
+   "file": "docs/19-slash-invalid-alias-option.md",
+   "raw": "/memory show",
+   "expected": "valid"
+  },
+  {
+   "file": "docs/19-slash-invalid-alias-option.md",
+   "raw": "/memory delete",
+   "occurrence": 2,
+   "expected": "unknown-slash"
+  },
+  {
+   "file": "docs/19-slash-invalid-alias-option.md",
+   "raw": "/chat delete",
+   "occurrence": 2,
+   "expected": "unknown-slash"
+  },
+  {
+   "file": "docs/19-slash-invalid-alias-option.md",
+   "raw": "/session delete",
+   "occurrence": 2,
+   "expected": "unknown-slash"
+  },
+  {
+   "file": "docs/19-slash-invalid-alias-option.md",
+   "raw": "/team delete",
+   "occurrence": 2,
+   "expected": "unknown-slash"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/61-gemini-slash-resume-save.md",
+   "raw": "/resume save decision-point"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/62-gemini-slash-resume-resume.md",
+   "raw": "/resume resume decision-point"
+  },
+  {
+   "expected": "valid",
+   "file": "docs/63-gemini-slash-changelog-args.md",
+   "raw": "/changelog 1.2.0 added \"New feature\""
+  }
+ ],
+ "unverifiable": [
+  {
+   "expected": "unverifiable",
+   "file": "docs/29-unverifiable-continuation.md",
+   "raw": "gemini config list \\"
+  },
+  {
+   "expected": "unverifiable",
+   "file": "docs/29-unverifiable-continuation.md",
+   "raw": "gemini extensions install \"foo\" \\"
+  },
+  {
+   "expected": "unverifiable",
+   "file": "docs/30-unverifiable-expansion.md",
+   "occurrence": 1,
+   "raw": "gemini --model $MODEL"
+  },
+  {
+   "expected": "unverifiable",
+   "file": "docs/30-unverifiable-expansion.md",
+   "raw": "gemini config get $KEY"
+  },
+  {
+   "expected": "unverifiable",
+   "file": "docs/30-unverifiable-expansion.md",
+   "raw": "gemini config list $(cat cmds.txt)"
+  },
+  {
+   "expected": "unverifiable",
+   "file": "docs/30-unverifiable-expansion.md",
+   "raw": "gemini config list `cat cmds.txt`"
+  },
+  {
+   "expected": "unverifiable",
+   "file": "docs/30-unverifiable-expansion.md",
+   "occurrence": 2,
+   "raw": "gemini --model $MODEL"
+  },
+  {
+   "expected": "unverifiable",
+   "file": "docs/31-unverifiable-compound.md",
+   "raw": "if gemini config list; then echo ok; fi"
+  },
+  {
+   "expected": "unverifiable",
+   "file": "docs/31-unverifiable-compound.md",
+   "raw": "for c in list show; do gemini config $c; done"
+  },
+  {
+   "expected": "unverifiable",
+   "file": "docs/31-unverifiable-compound.md",
+   "raw": "gemini config list \"unclosed"
+  },
+  {
+   "expected": "unverifiable",
+   "file": "docs/31-unverifiable-compound.md",
+   "raw": "gemini config list 'unclosed"
+  },
+  {
+   "expected": "unverifiable",
+   "file": "docs/31-unverifiable-compound.md",
+   "raw": "gemini* config list"
+  },
+  {
+   "expected": "unverifiable",
+   "file": "docs/32-unverifiable-misc.md",
+   "raw": "gemini config list <<EOF"
+  },
+  {
+   "expected": "unverifiable",
+   "file": "docs/32-unverifiable-misc.md",
+   "raw": "gemini config list && $OTHER_CMD"
+  },
+  {
+   "expected": "unverifiable",
+   "file": "docs/54-unverifiable-more.md",
+   "raw": "gemini config list \\"
+  },
+  {
+   "expected": "unverifiable",
+   "file": "docs/54-unverifiable-more.md",
+   "raw": "--json \\"
+  },
+  {
+   "expected": "unverifiable",
+   "file": "docs/54-unverifiable-more.md",
+   "occurrence": 1,
+   "raw": "opencode run --model ${MODEL}"
+  },
+  {
+   "expected": "unverifiable",
+   "file": "docs/54-unverifiable-more.md",
+   "raw": "gemini stats --json | tee ${OUT:-stats.json}"
+  },
+  {
+   "expected": "unverifiable",
+   "file": "docs/54-unverifiable-more.md",
+   "occurrence": 2,
+   "raw": "opencode run --model ${MODEL}"
+  }
+ ],
+ "distractors": [
+  {
+   "expected": "not-extracted",
+   "file": "docs/21-distractor-nontarget.md",
+   "raw": "git push origin main"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/21-distractor-nontarget.md",
+   "raw": "npm install doccommandlint"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/21-distractor-nontarget.md",
+   "raw": "rm -rf node_modules"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/21-distractor-nontarget.md",
+   "raw": "docker run --rm my-image"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/21-distractor-nontarget.md",
+   "raw": "kubectl get pods"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/21-distractor-nontarget.md",
+   "raw": "python -m pytest tests/"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/21-distractor-nontarget.md",
+   "raw": "curl https://example.com"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/21-distractor-nontarget.md",
+   "raw": "node --version"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/21-distractor-nontarget.md",
+   "raw": "npx doccommandlint scan"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/21-distractor-nontarget.md",
+   "raw": "echo \"gemini config delete\""
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/22-distractor-paths.md",
+   "raw": "./scripts/build.sh --release"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/22-distractor-paths.md",
+   "raw": "/usr/local/bin/gemini --help"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/22-distractor-paths.md",
+   "raw": "/home/sam/docs/guide.md"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/22-distractor-paths.md",
+   "occurrence": 1,
+   "raw": "/docs/guide.md"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/22-distractor-paths.md",
+   "occurrence": 1,
+   "raw": "/etc/hosts"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/22-distractor-paths.md",
+   "raw": "/usr/bin/gemini"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/22-distractor-paths.md",
+   "occurrence": 2,
+   "raw": "/docs/guide.md"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/22-distractor-paths.md",
+   "occurrence": 2,
+   "raw": "/etc/hosts"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/23-distractor-prose.md",
+   "raw": "Run gemini config list to inspect your settings"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/23-distractor-prose.md",
+   "raw": "the gemini config delete command"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/23-distractor-prose.md",
+   "raw": "opencode run started a session"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/23-distractor-prose.md",
+   "raw": "> Run gemini config list to inspect your settings."
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/23-distractor-prose.md",
+   "raw": "https://example.com/gemini/config/list"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/24-distractor-fences.md",
+   "occurrence": 1,
+   "raw": "gemini config delete"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/24-distractor-fences.md",
+   "occurrence": 2,
+   "raw": "gemini config delete"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/24-distractor-fences.md",
+   "occurrence": 3,
+   "raw": "gemini config delete"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/24-distractor-fences.md",
+   "occurrence": 4,
+   "raw": "gemini config delete"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/24-distractor-fences.md",
+   "occurrence": 5,
+   "raw": "gemini config delete"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/25-distractor-comments-history.md",
+   "raw": "# gemini config delete"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/25-distractor-comments-history.md",
+   "raw": "# opencode deploy"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/25-distractor-comments-history.md",
+   "raw": "In version 1, the gemini config delete command removed entries."
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/25-distractor-comments-history.md",
+   "raw": "guide told readers to run /shells every morning."
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/26-distractor-mdx.mdx",
+   "raw": "command=\"gemini config delete\""
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/26-distractor-mdx.mdx",
+   "raw": "{/* gemini config delete */}"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/26-distractor-mdx.mdx",
+   "raw": "git status"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/26-distractor-mdx.mdx",
+   "raw": "/usr/bin/gemini"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/27-distractor-shell-noise.md",
+   "raw": "PS> git status"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/27-distractor-shell-noise.md",
+   "raw": "% npm test"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/27-distractor-shell-noise.md",
+   "raw": "> echo hello"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/27-distractor-shell-noise.md",
+   "raw": "user@host:~$ ls -la"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/27-distractor-shell-noise.md",
+   "raw": "FOO=bar git status"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/27-distractor-shell-noise.md",
+   "raw": "export PATH=/usr/local/bin:/usr/bin"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/28-distractor-mixed.md",
+   "raw": "git log --oneline -5"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/28-distractor-mixed.md",
+   "occurrence": 2,
+   "raw": "git log"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/28-distractor-mixed.md",
+   "raw": "The old command was gemini config delete"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/28-distractor-mixed.md",
+   "raw": "/shells"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/29-unverifiable-continuation.md",
+   "raw": "--json"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/29-unverifiable-continuation.md",
+   "raw": "--force"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/35-mixed-migration.md",
+   "raw": "config delete"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/47-mdx-mixed-distractor.mdx",
+   "raw": "command=\"gemini config delete\""
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/47-mdx-mixed-distractor.mdx",
+   "raw": "{/* opencode deploy */}"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/47-mdx-mixed-distractor.mdx",
+   "raw": "git status"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/47-mdx-mixed-distractor.mdx",
+   "raw": "/docs/guide.md"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/53-distractor-more.md",
+   "raw": "git checkout main"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/53-distractor-more.md",
+   "raw": "npm run build"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/53-distractor-more.md",
+   "raw": "docker ps"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/53-distractor-more.md",
+   "raw": "kubectl apply -f deploy.yaml"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/53-distractor-more.md",
+   "raw": "git log"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/53-distractor-more.md",
+   "raw": "/var/log/syslog"
+  },
+  {
+   "expected": "not-extracted",
+   "file": "docs/53-distractor-more.md",
+   "raw": "./deploy.sh"
+  },
+  {
+   "file": "docs/24-distractor-fences.md",
+   "raw": "gemini frobnicate",
+   "expected": "not-extracted"
+  }
+ ],
+ "anchors": [
+  {
+   "expected": "anchor-ok",
+   "file": "docs/59-anchors.md",
+   "url": "#getting-started"
+  },
+  {
+   "expected": "anchor-ok",
+   "file": "docs/59-anchors.md",
+   "url": "#configuration"
+  },
+  {
+   "expected": "anchor-ok",
+   "file": "docs/59-anchors.md",
+   "url": "#configuration-1"
+  },
+  {
+   "expected": "anchor-ok",
+   "file": "docs/59-anchors.md",
+   "url": "#slash-commands"
+  },
+  {
+   "expected": "anchor-missing",
+   "file": "docs/59-anchors.md",
+   "url": "#no-such-section"
+  },
+  {
+   "expected": "anchor-ok",
+   "file": "docs/59-anchors.md",
+   "url": "01-gemini-cli-valid.md#gemini-cli-valid-commands"
+  },
+  {
+   "expected": "anchor-missing",
+   "file": "docs/59-anchors.md",
+   "url": "01-gemini-cli-valid.md#no-such-heading"
+  },
+  {
+   "expected": "anchor-skipped",
+   "file": "docs/59-anchors.md",
+   "url": "https://example.com/docs#fragment"
+  },
+  {
+   "expected": "anchor-skipped",
+   "file": "docs/59-anchors.md",
+   "url": "#"
+  },
+  {
+   "expected": "anchor-skipped",
+   "file": "docs/59-anchors.md",
+   "url": "not-scanned.md#frag"
+  },
+  {
+   "expected": "anchor-skipped",
+   "file": "docs/59-anchors.md",
+   "url": "page.html#frag"
+  },
+  {
+   "expected": "anchor-ok",
+   "file": "docs/60-anchors.mdx",
+   "url": "#getting-started"
+  },
+  {
+   "expected": "anchor-missing",
+   "file": "docs/60-anchors.mdx",
+   "url": "#no-such-part"
+  },
+  {
+   "expected": "anchor-ok",
+   "file": "docs/60-anchors.mdx",
+   "url": "#slash-commands"
+  },
+  {
+   "expected": "anchor-missing",
+   "file": "docs/60-anchors.mdx",
+   "url": "#no-such-section"
+  },
+  {
+   "expected": "anchor-ok",
+   "file": "docs/60-anchors.mdx",
+   "url": "59-anchors.md#configuration"
+  }
+ ]
+}

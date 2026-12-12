@@ -1,0 +1,75 @@
+=== npm run test:run ===
+
+> doccommandlint@0.1.0 test:run
+> vitest run
+
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90m/home/hatch/workspace/p043-establishment/doccommandlint[39m
+
+ [32m✓[39m tests/compare/commands.test.ts [2m([22m[2m32 tests[22m[2m)[22m[32m 30[2mms[22m[39m
+ [32m✓[39m tests/registry/opencode/opencode.test.ts [2m([22m[2m18 tests[22m[2m)[22m[32m 188[2mms[22m[39m
+ [32m✓[39m tests/registry/gemini/gemini.test.ts [2m([22m[2m31 tests[22m[2m)[22m[33m 341[2mms[22m[39m
+ [32m✓[39m tests/report/html/html.test.ts [2m([22m[2m27 tests[22m[2m)[22m[32m 67[2mms[22m[39m
+ [32m✓[39m tests/registry/core/normalize.test.ts [2m([22m[2m16 tests[22m[2m)[22m[32m 62[2mms[22m[39m
+ [32m✓[39m tests/extract/extract.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 286[2mms[22m[39m
+ [32m✓[39m tests/config/config.test.ts [2m([22m[2m31 tests[22m[2m)[22m[32m 210[2mms[22m[39m
+ [32m✓[39m tests/registry/core/help-parser.test.ts [2m([22m[2m19 tests[22m[2m)[22m[32m 83[2mms[22m[39m
+ [32m✓[39m tests/report/json/json.test.ts [2m([22m[2m21 tests[22m[2m)[22m[32m 185[2mms[22m[39m
+ [32m✓[39m tests/docs/markdown/markdown.test.ts [2m([22m[2m17 tests[22m[2m)[22m[33m 302[2mms[22m[39m
+ [32m✓[39m tests/docs/markdown/mdx.test.ts [2m([22m[2m14 tests[22m[2m)[22m[33m 377[2mms[22m[39m
+ [32m✓[39m tests/integration/t012.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 235[2mms[22m[39m
+ [32m✓[39m tests/config/registry.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 249[2mms[22m[39m
+ [32m✓[39m tests/security/no-exec/no-exec.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 200[2mms[22m[39m
+ [32m✓[39m tests/registry/core/manifest.test.ts [2m([22m[2m14 tests[22m[2m)[22m[32m 204[2mms[22m[39m
+ [32m✓[39m tests/config/report.test.ts [2m([22m[2m18 tests[22m[2m)[22m[32m 36[2mms[22m[39m
+ [32m✓[39m tests/anchors/anchors.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 271[2mms[22m[39m
+ [32m✓[39m tests/extract/tokenize.test.ts [2m([22m[2m27 tests[22m[2m)[22m[32m 26[2mms[22m[39m
+ [32m✓[39m tests/report/json/terminal.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m tests/docs/markdown/unsupported.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 205[2mms[22m[39m
+ [32m✓[39m tests/config/schemas-sync.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 84[2mms[22m[39m
+[90mstdout[2m | tests/golden/golden.test.ts[2m > [22m[2mT011 golden corpus oracle[2m > [22m[2mscores the fixed 60-file corpus against the golden labels
+[22m[39moracle: TP=131 FP=0 FN=0 precision=1.0000 recall=1.0000 position=330/330 unsupported=19/19 distractors=61 leaks=0 anchors=16/16
+
+ [32m✓[39m tests/golden/golden.test.ts [2m([22m[2m1 test[22m[2m)[22m[33m 1431[2mms[22m[39m
+   [32m✓[39m T011 golden corpus oracle [2m(1)[22m
+     [33m[2m✓[22m[39m scores the fixed 60-file corpus against the golden labels[33m 1429[2mms[22m[39m
+ [32m✓[39m tests/cli/cli.test.ts [2m([22m[2m25 tests[22m[2m)[22m[33m 47129[2mms[22m[39m
+   [32m✓[39m scan — exit code 0: clean scan [2m(3)[22m
+     [33m[2m✓[22m[39m exits 0, prints the table summary, and reports no errors[33m 7193[2mms[22m[39m
+     [33m[2m✓[22m[39m does not exit 1 for UNVERIFIABLE items (partial registry)[33m 5180[2mms[22m[39m
+     [33m[2m✓[22m[39m warnings do not cause exit 1 (missing anchor)[33m 2241[2mms[22m[39m
+   [32m✓[39m scan — exit code 1: deterministic errors [2m(2)[22m
+     [33m[2m✓[22m[39m exits 1 for an unknown slash command and an unknown subcommand[33m 1768[2mms[22m[39m
+     [33m[2m✓[22m[39m exits 1 for an unknown option in a known command scope[33m 1939[2mms[22m[39m
+   [32m✓[39m scan — exit code 2: invalid config / input / schema [2m(6)[22m
+     [33m[2m✓[22m[39m exits 2 when no config file exists[33m 1790[2mms[22m[39m
+     [33m[2m✓[22m[39m exits 2 when the config schema is invalid[33m 1813[2mms[22m[39m
+     [33m[2m✓[22m[39m exits 2 when no documents match[33m 1856[2mms[22m[39m
+     [33m[2m✓[22m[39m exits 2 for an unknown --format value[33m 1820[2mms[22m[39m
+     [33m[2m✓[22m[39m exits 2 for html without --out[33m 2018[2mms[22m[39m
+     [33m[2m✓[22m[39m exits 2 for an unknown option[33m 1766[2mms[22m[39m
+   [32m✓[39m scan — exit code 3: registry unavailable [2m(2)[22m
+     [33m[2m✓[22m[39m exits 3 when the registry manifest cannot be read[33m 1803[2mms[22m[39m
+     [33m[2m✓[22m[39m exits 3 when a help snapshot cannot be read[33m 1817[2mms[22m[39m
+   [32m✓[39m scan — JSON output [2m(3)[22m
+     [33m[2m✓[22m[39m writes --format json --out <path> and the file validates[33m 1786[2mms[22m[39m
+     [33m[2m✓[22m[39m prints JSON to stdout when --format json has no --out[33m 1841[2mms[22m[39m
+     [33m[2m✓[22m[39m scans explicit CLI paths instead of the config globs[33m 2046[2mms[22m[39m
+   [32m✓[39m scan — table,json,html --out <dir> [2m(1)[22m
+     [33m[2m✓[22m[39m writes doccommandlint.json and report.html into the directory[33m 1754[2mms[22m[39m
+   [32m✓[39m registry validate [2m(3)[22m
+     [33m[2m✓[22m[39m exits 0 for a valid manifest[33m 1539[2mms[22m[39m
+     [33m[2m✓[22m[39m exits 2 for a schema-invalid manifest[33m 1753[2mms[22m[39m
+     [33m[2m✓[22m[39m exits 3 for a missing manifest file[33m 1641[2mms[22m[39m
+   [32m✓[39m scan — help snapshot registry source [2m(1)[22m
+     [33m[2m✓[22m[39m loads a target registry from a --help snapshot[33m 1745[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m23 passed[39m[22m[90m (23)[39m
+[2m      Tests [22m [1m[32m383 passed[39m[22m[90m (383)[39m
+[2m   Start at [22m 14:30:15
+[2m   Duration [22m 51.65s[2m (tests 75%, import 20%, transform 5%, worker 1%)[22m
+
+[2m    Isolate [22m [33m23 workers spawned[39m[2m · ~586ms startup each (spawn + environment, per file)[22m
+[2m            [22m [2mat least ~3.91s faster with [22m[33misolate: false[39m[2m — reuses workers across files instead of one per file[22m
+
+EXIT_test_run=0

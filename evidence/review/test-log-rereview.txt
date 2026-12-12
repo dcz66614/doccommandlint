@@ -1,0 +1,181 @@
+===== npm run typecheck =====
+
+> doccommandlint@0.1.0 typecheck
+> tsc --noEmit
+
+[exit=0]
+
+===== npm run lint =====
+
+> doccommandlint@0.1.0 lint
+> eslint .
+
+[exit=0]
+
+===== npm run test:run =====
+
+> doccommandlint@0.1.0 test:run
+> vitest run
+
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90m/home/hatch/workspace/p043-establishment/doccommandlint[39m
+
+[90mstdout[2m | tests/golden/golden.test.ts[2m > [22m[2mT011 golden corpus oracle[2m > [22m[2mscores the fixed 60-file corpus against the golden labels
+[22m[39moracle: TP=130 FP=0 FN=0 precision=1.0000 recall=1.0000 position=330/330 unsupported=19/19 distractors=61 leaks=0 anchors=16/16
+
+ [32m✓[39m tests/golden/golden.test.ts [2m([22m[2m1 test[22m[2m)[22m[33m 2220[2mms[22m[39m
+   [32m✓[39m T011 golden corpus oracle [2m(1)[22m
+     [33m[2m✓[22m[39m scores the fixed 60-file corpus against the golden labels[33m 2215[2mms[22m[39m
+ [32m✓[39m tests/registry/gemini/gemini.test.ts [2m([22m[2m31 tests[22m[2m)[22m[33m 473[2mms[22m[39m
+ [32m✓[39m tests/integration/fix-t013.test.ts [2m([22m[2m10 tests[22m[2m)[22m[33m 5810[2mms[22m[39m
+   [32m✓[39m FIX-T013-R04 — probeHelp enabled warns and never probes (ADR-003) [2m(3)[22m
+     [33m[2m✓[22m[39m the real CLI prints the warning to stderr and the table report carries it[33m 5313[2mms[22m[39m
+ [32m✓[39m tests/extract/extract.test.ts [2m([22m[2m18 tests[22m[2m)[22m[33m 473[2mms[22m[39m
+ [32m✓[39m tests/docs/markdown/markdown.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 239[2mms[22m[39m
+ [32m✓[39m tests/docs/markdown/mdx.test.ts [2m([22m[2m14 tests[22m[2m)[22m[33m 322[2mms[22m[39m
+ [32m✓[39m tests/security/no-exec/no-exec.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 296[2mms[22m[39m
+ [32m✓[39m tests/integration/t012.test.ts [2m([22m[2m4 tests[22m[2m)[22m[32m 259[2mms[22m[39m
+ [32m✓[39m tests/anchors/anchors.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 281[2mms[22m[39m
+ [32m✓[39m tests/registry/opencode/opencode.test.ts [2m([22m[2m18 tests[22m[2m)[22m[32m 192[2mms[22m[39m
+ [32m✓[39m tests/config/registry.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 112[2mms[22m[39m
+ [32m✓[39m tests/config/config.test.ts [2m([22m[2m31 tests[22m[2m)[22m[32m 172[2mms[22m[39m
+ [32m✓[39m tests/docs/markdown/unsupported.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 225[2mms[22m[39m
+ [32m✓[39m tests/registry/core/manifest.test.ts [2m([22m[2m14 tests[22m[2m)[22m[32m 212[2mms[22m[39m
+ [32m✓[39m tests/report/json/json.test.ts [2m([22m[2m21 tests[22m[2m)[22m[32m 194[2mms[22m[39m
+ [32m✓[39m tests/config/report.test.ts [2m([22m[2m18 tests[22m[2m)[22m[32m 187[2mms[22m[39m
+ [32m✓[39m tests/config/schemas-sync.test.ts [2m([22m[2m6 tests[22m[2m)[22m[32m 90[2mms[22m[39m
+ [32m✓[39m tests/registry/core/normalize.test.ts [2m([22m[2m25 tests[22m[2m)[22m[32m 99[2mms[22m[39m
+ [32m✓[39m tests/compare/commands.test.ts [2m([22m[2m33 tests[22m[2m)[22m[32m 78[2mms[22m[39m
+ [32m✓[39m tests/extract/tokenize.test.ts [2m([22m[2m27 tests[22m[2m)[22m[32m 61[2mms[22m[39m
+ [32m✓[39m tests/registry/core/help-parser.test.ts [2m([22m[2m19 tests[22m[2m)[22m[32m 25[2mms[22m[39m
+ [32m✓[39m tests/report/json/terminal.test.ts [2m([22m[2m5 tests[22m[2m)[22m[32m 10[2mms[22m[39m
+ [32m✓[39m tests/report/html/html.test.ts [2m([22m[2m27 tests[22m[2m)[22m[32m 90[2mms[22m[39m
+ [32m✓[39m tests/cli/cli.test.ts [2m([22m[2m25 tests[22m[2m)[22m[33m 46946[2mms[22m[39m
+   [32m✓[39m scan — exit code 0: clean scan [2m(3)[22m
+     [33m[2m✓[22m[39m exits 0, prints the table summary, and reports no errors[33m 5006[2mms[22m[39m
+     [33m[2m✓[22m[39m does not exit 1 for UNVERIFIABLE items (partial registry)[33m 4761[2mms[22m[39m
+     [33m[2m✓[22m[39m warnings do not cause exit 1 (missing anchor)[33m 4711[2mms[22m[39m
+   [32m✓[39m scan — exit code 1: deterministic errors [2m(2)[22m
+     [33m[2m✓[22m[39m exits 1 for an unknown slash command and an unknown subcommand[33m 3628[2mms[22m[39m
+     [33m[2m✓[22m[39m exits 1 for an unknown option in a known command scope[33m 1576[2mms[22m[39m
+   [32m✓[39m scan — exit code 2: invalid config / input / schema [2m(6)[22m
+     [33m[2m✓[22m[39m exits 2 when no config file exists[33m 1681[2mms[22m[39m
+     [33m[2m✓[22m[39m exits 2 when the config schema is invalid[33m 1741[2mms[22m[39m
+     [33m[2m✓[22m[39m exits 2 when no documents match[33m 1752[2mms[22m[39m
+     [33m[2m✓[22m[39m exits 2 for an unknown --format value[33m 1672[2mms[22m[39m
+     [33m[2m✓[22m[39m exits 2 for html without --out[33m 1740[2mms[22m[39m
+     [33m[2m✓[22m[39m exits 2 for an unknown option[33m 1599[2mms[22m[39m
+   [32m✓[39m scan — exit code 3: registry unavailable [2m(2)[22m
+     [33m[2m✓[22m[39m exits 3 when the registry manifest cannot be read[33m 1801[2mms[22m[39m
+     [33m[2m✓[22m[39m exits 3 when a help snapshot cannot be read[33m 1602[2mms[22m[39m
+   [32m✓[39m scan — JSON output [2m(3)[22m
+     [33m[2m✓[22m[39m writes --format json --out <path> and the file validates[33m 1636[2mms[22m[39m
+     [33m[2m✓[22m[39m prints JSON to stdout when --format json has no --out[33m 1866[2mms[22m[39m
+     [33m[2m✓[22m[39m scans explicit CLI paths instead of the config globs[33m 1723[2mms[22m[39m
+   [32m✓[39m scan — table,json,html --out <dir> [2m(1)[22m
+     [33m[2m✓[22m[39m writes doccommandlint.json and report.html into the directory[33m 1662[2mms[22m[39m
+   [32m✓[39m registry validate [2m(3)[22m
+     [33m[2m✓[22m[39m exits 0 for a valid manifest[33m 1760[2mms[22m[39m
+     [33m[2m✓[22m[39m exits 2 for a schema-invalid manifest[33m 1591[2mms[22m[39m
+     [33m[2m✓[22m[39m exits 3 for a missing manifest file[33m 1647[2mms[22m[39m
+   [32m✓[39m scan — help snapshot registry source [2m(1)[22m
+     [33m[2m✓[22m[39m loads a target registry from a --help snapshot[33m 1770[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m24 passed[39m[22m[90m (24)[39m
+[2m      Tests [22m [1m[32m404 passed[39m[22m[90m (404)[39m
+[2m   Start at [22m 15:12:05
+[2m   Duration [22m 49.86s[2m (tests 78%, import 18%, transform 3%, worker 1%)[22m
+
+[2m    Isolate [22m [33m24 workers spawned[39m[2m · ~587ms startup each (spawn + environment, per file)[22m
+[2m            [22m [2mat least ~4.11s faster with [22m[33misolate: false[39m[2m — reuses workers across files instead of one per file[22m
+
+[exit=0]
+
+===== npm run test:e2e =====
+
+> doccommandlint@0.1.0 test:e2e
+> playwright test
+
+
+Running 7 tests using 2 workers
+
+  ✓  2 tests/e2e/html-report.spec.ts:113:3 › offline HTML report › loads offline with zero external requests (622ms)
+  ✓  1 tests/e2e/html-report.spec.ts:134:3 › offline HTML report › severity filter hides non-matching diagnostics (707ms)
+  ✓  3 tests/e2e/html-report.spec.ts:143:3 › offline HTML report › rule and target filters combine (503ms)
+  ✓  4 tests/e2e/html-report.spec.ts:154:3 › offline HTML report › clicking a diagnostic shows its file, line and highlighted snippet (594ms)
+  ✓  5 tests/e2e/html-report.spec.ts:166:3 › offline HTML report › snippet uses the source line with the reference highlighted (427ms)
+  ✓  6 tests/e2e/html-report.spec.ts:175:3 › offline HTML report › registry evidence pane shows the selected diagnostic's registry (655ms)
+  ✓  7 tests/e2e/html-report.spec.ts:190:3 › offline HTML report › footer shows schema version, scan time, tool version and config hash (322ms)
+
+  7 passed (5.2s)
+[exit=0]
+
+===== npm run verify:release =====
+
+> doccommandlint@0.1.0 verify:release
+> node scripts/verify-release.mjs
+
+ok: package manifest (package.json)
+ok: dependency lockfile (package-lock.json)
+ok: built CLI entry point (dist/cli/index.js)
+ok: package manifest parses as JSON (package.json)
+ok: dependency lockfile parses as JSON (package-lock.json)
+verify:release PASS (T001 stub checks)
+[exit=0]
+
+===== npx tsx tests/oracle/run-oracle.ts =====
+{
+  "filesScanned": 60,
+  "referencesExtracted": 330,
+  "scanExitCode": 1,
+  "labels": {
+    "references": 330,
+    "valid": 200,
+    "invalid": 130,
+    "unverifiable": 19,
+    "distractors": 61,
+    "anchors": 16
+  },
+  "tp": 130,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1,
+  "recall": 1,
+  "position": {
+    "checked": 330,
+    "passed": 330,
+    "rate": 1
+  },
+  "unverifiableCheck": {
+    "checked": 19,
+    "passed": 19
+  },
+  "distractorCheck": {
+    "checked": 61,
+    "leaks": 0
+  },
+  "anchorCheck": {
+    "checked": 16,
+    "passed": 16
+  },
+  "completeness": {
+    "unlabeledReferences": [],
+    "unlabeledUnverifiable": [],
+    "unexpectedErrorDiagnostics": [],
+    "unexpectedParseUnsupported": [],
+    "registryIncompleteDiagnostics": [],
+    "unexpectedAnchorMissing": []
+  },
+  "failures": [],
+  "thresholds": {
+    "precision": true,
+    "recall": true,
+    "position": true,
+    "unsupported": true,
+    "anchors": true,
+    "distractors": true,
+    "completeness": true
+  },
+  "passed": true
+}
+[exit=0]

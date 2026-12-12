@@ -1,0 +1,511 @@
+{
+  "schemaVersion": 1,
+  "targetId": "opencode",
+  "version": "1.0.0",
+  "completeness": "complete",
+  "commands": [
+    {
+      "targetId": "opencode",
+      "kind": "cli-command",
+      "path": [],
+      "aliases": [],
+      "options": [
+        {
+          "scopePath": [],
+          "long": "help",
+          "short": "h"
+        },
+        {
+          "scopePath": [],
+          "long": "version",
+          "short": "v"
+        },
+        {
+          "scopePath": [],
+          "long": "model",
+          "short": "m",
+          "takesValue": true
+        },
+        {
+          "scopePath": [],
+          "long": "agent",
+          "short": "a"
+        },
+        {
+          "scopePath": [],
+          "long": "session",
+          "short": "s"
+        },
+        {
+          "scopePath": [],
+          "long": "print"
+        },
+        {
+          "scopePath": [],
+          "long": "continue",
+          "short": "c"
+        }
+      ],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    },
+    {
+      "targetId": "opencode",
+      "kind": "cli-command",
+      "path": [
+        "run"
+      ],
+      "aliases": [],
+      "options": [
+        {
+          "scopePath": [
+            "run"
+          ],
+          "long": "help",
+          "short": "h"
+        },
+        {
+          "scopePath": [
+            "run"
+          ],
+          "long": "model",
+          "short": "m",
+          "takesValue": true
+        },
+        {
+          "scopePath": [
+            "run"
+          ],
+          "long": "agent",
+          "short": "a"
+        },
+        {
+          "scopePath": [
+            "run"
+          ],
+          "long": "format",
+          "takesValue": true
+        }
+      ],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    },
+    {
+      "targetId": "opencode",
+      "kind": "cli-command",
+      "path": [
+        "serve"
+      ],
+      "aliases": [],
+      "options": [
+        {
+          "scopePath": [
+            "serve"
+          ],
+          "long": "help",
+          "short": "h"
+        },
+        {
+          "scopePath": [
+            "serve"
+          ],
+          "long": "port",
+          "short": "p",
+          "takesValue": true
+        },
+        {
+          "scopePath": [
+            "serve"
+          ],
+          "long": "host",
+          "takesValue": true
+        }
+      ],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    },
+    {
+      "targetId": "opencode",
+      "kind": "cli-command",
+      "path": [
+        "auth"
+      ],
+      "aliases": [],
+      "options": [
+        {
+          "scopePath": [
+            "auth"
+          ],
+          "long": "help",
+          "short": "h"
+        }
+      ],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    },
+    {
+      "targetId": "opencode",
+      "kind": "cli-command",
+      "path": [
+        "auth",
+        "login"
+      ],
+      "aliases": [],
+      "options": [
+        {
+          "scopePath": [
+            "auth",
+            "login"
+          ],
+          "long": "help",
+          "short": "h"
+        }
+      ],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    },
+    {
+      "targetId": "opencode",
+      "kind": "cli-command",
+      "path": [
+        "auth",
+        "logout"
+      ],
+      "aliases": [],
+      "options": [
+        {
+          "scopePath": [
+            "auth",
+            "logout"
+          ],
+          "long": "help",
+          "short": "h"
+        }
+      ],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    },
+    {
+      "targetId": "opencode",
+      "kind": "cli-command",
+      "path": [
+        "models"
+      ],
+      "aliases": [],
+      "options": [
+        {
+          "scopePath": [
+            "models"
+          ],
+          "long": "help",
+          "short": "h"
+        }
+      ],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    },
+    {
+      "targetId": "opencode",
+      "kind": "cli-command",
+      "path": [
+        "upgrade"
+      ],
+      "aliases": [],
+      "options": [
+        {
+          "scopePath": [
+            "upgrade"
+          ],
+          "long": "help",
+          "short": "h"
+        }
+      ],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    },
+    {
+      "targetId": "opencode",
+      "kind": "slash-command",
+      "path": [
+        "init"
+      ],
+      "aliases": [],
+      "options": [],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    },
+    {
+      "targetId": "opencode",
+      "kind": "slash-command",
+      "path": [
+        "review"
+      ],
+      "aliases": [],
+      "options": [],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    },
+    {
+      "targetId": "opencode",
+      "kind": "slash-command",
+      "path": [
+        "plan"
+      ],
+      "aliases": [],
+      "options": [],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    },
+    {
+      "targetId": "opencode",
+      "kind": "slash-command",
+      "path": [
+        "compact"
+      ],
+      "aliases": [],
+      "options": [],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    },
+    {
+      "targetId": "opencode",
+      "kind": "slash-command",
+      "path": [
+        "undo"
+      ],
+      "aliases": [],
+      "options": [],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    },
+    {
+      "targetId": "opencode",
+      "kind": "slash-command",
+      "path": [
+        "redo"
+      ],
+      "aliases": [],
+      "options": [],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    },
+    {
+      "targetId": "opencode",
+      "kind": "slash-command",
+      "path": [
+        "new"
+      ],
+      "aliases": [],
+      "options": [],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    },
+    {
+      "targetId": "opencode",
+      "kind": "slash-command",
+      "path": [
+        "share"
+      ],
+      "aliases": [],
+      "options": [],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    },
+    {
+      "targetId": "opencode",
+      "kind": "slash-command",
+      "path": [
+        "export"
+      ],
+      "aliases": [],
+      "options": [],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    },
+    {
+      "targetId": "opencode",
+      "kind": "slash-command",
+      "path": [
+        "agents"
+      ],
+      "aliases": [],
+      "options": [],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    },
+    {
+      "targetId": "opencode",
+      "kind": "slash-command",
+      "path": [
+        "theme"
+      ],
+      "aliases": [],
+      "options": [],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    },
+    {
+      "targetId": "opencode",
+      "kind": "slash-command",
+      "path": [
+        "model"
+      ],
+      "aliases": [],
+      "options": [],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    },
+    {
+      "targetId": "opencode",
+      "kind": "slash-command",
+      "path": [
+        "session"
+      ],
+      "aliases": [],
+      "options": [],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    },
+    {
+      "targetId": "opencode",
+      "kind": "slash-command",
+      "path": [
+        "session",
+        "new"
+      ],
+      "aliases": [],
+      "options": [],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    },
+    {
+      "targetId": "opencode",
+      "kind": "slash-command",
+      "path": [
+        "session",
+        "list"
+      ],
+      "aliases": [],
+      "options": [],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    },
+    {
+      "targetId": "opencode",
+      "kind": "slash-command",
+      "path": [
+        "session",
+        "fork"
+      ],
+      "aliases": [],
+      "options": [],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    },
+    {
+      "targetId": "opencode",
+      "kind": "slash-command",
+      "path": [
+        "doctor"
+      ],
+      "aliases": [],
+      "options": [],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    },
+    {
+      "targetId": "opencode",
+      "kind": "slash-command",
+      "path": [
+        "help"
+      ],
+      "aliases": [],
+      "options": [],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    },
+    {
+      "targetId": "opencode",
+      "kind": "slash-command",
+      "path": [
+        "exit"
+      ],
+      "aliases": [],
+      "options": [],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    },
+    {
+      "targetId": "opencode",
+      "kind": "slash-command",
+      "path": [
+        "team"
+      ],
+      "aliases": [],
+      "options": [],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    },
+    {
+      "targetId": "opencode",
+      "kind": "slash-command",
+      "path": [
+        "team",
+        "plan"
+      ],
+      "aliases": [],
+      "options": [],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    },
+    {
+      "targetId": "opencode",
+      "kind": "slash-command",
+      "path": [
+        "team",
+        "review"
+      ],
+      "aliases": [],
+      "options": [],
+      "sourceKind": "manifest",
+      "completeness": "complete",
+      "sourcePath": "registries/opencode.registry.json"
+    }
+  ],
+  "sources": [
+    {
+      "kind": "manifest",
+      "path": "registries/opencode.registry.json",
+      "detail": "T011 synthetic complete registry for the opencode target"
+    }
+  ]
+}

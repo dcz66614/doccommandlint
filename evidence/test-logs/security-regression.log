@@ -1,0 +1,35 @@
+=== T012 security regression (re-run for the record, 2026-12-09) ===
+--- [1] default corpus scan, fake gemini/opencode on PATH ---
+SCAN_EXIT=1
+SENTINEL: ABSENT
+--- [2] strace execve count (whole process tree) ---
+STRACE_SCAN_EXIT=1
+execve events: 1
+9913  execve("/usr/bin/node", ["node", "dist/cli/index.js", "scan", "--config", "tests/fixtures/corpus.config.jso"..., "--format", "json", "--out", "/tmp/t012-sec/out-strace2.json"], 0x7fffc30ceb68 /* 54 vars */) = 0
+SENTINEL: ABSENT
+--- [3] no-network namespace scan ---
+NONNET_SCAN_EXIT=1
+SENTINEL: ABSENT
+diagnostics identical (normal vs no-network): true
+metrics: {"errorCount":131,"warningCount":4,"infoCount":19,"unverifiableCount":19}
+--- [4] probeHelp:enabled config (must NOT probe) ---
+PROBE_SCAN_EXIT=1
+SENTINEL: ABSENT
+metrics: {"errorCount":131,"warningCount":4,"infoCount":19,"unverifiableCount":19}
+--- [5] static audit: spawn/network calls in src/ ---
+child_process/spawn/exec/fetch/http matches in src (excluding comments):
+src/cli/index.ts:20: * spawning a process. `main()` returns the exit code instead of
+src/cli/scan.ts:19: * spawns, or evaluates anything — including the documented commands
+src/config/load.ts:5: * scanning, no process spawning, no network access — loading a config or a
+src/docs/extract.ts:23: * strings. It never executes, spawns, or evaluates anything — no
+src/docs/extract.ts:24: * `eval`, no `exec`, no `child_process`. OpenCode `!` shell blocks and
+src/docs/anchors.ts:32: * or spawns anything.
+src/shell/tokenize.ts:5: * string scanning. It never evaluates, executes, or spawns anything:
+src/shell/tokenize.ts:6: * there is no `eval`, no `exec`, no `child_process`, and no shell
+src/registry/adapters/gemini.ts:13: *   loads, imports or executes any TypeScript file, never spawns a
+src/registry/adapters/opencode.ts:15: *   text to this adapter and is never executed, expanded or spawned.
+src/registry/adapters/opencode.ts:55: * `readdir` and `readFile`. It never spawns a process, never evaluates
+src/compare/commands.ts:58: * spawns, or evaluates anything.
+--- [5b] static audit corrected (comment lines excluded) ---
+grep -rn -E "child_process|execSync|spawn|execFile|fetch\(|node:http|eval\(" src/ --include="*.ts" | grep -v -E ":[0-9]+: \*" => no matches (grep exit 1)
+Conclusion: no spawn/exec/fetch/http/eval call exists in src/ outside doc comments.
